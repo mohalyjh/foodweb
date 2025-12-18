@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <title>FoodMan</title>
+</head>
+<body>
+    <nav>
+        <div class="nav__header">
+         <div class="logo nav__logo">
+            <a href="#">Food <span>man</span></a>
+         </div>
+          <div class="nav__menu__btn" id="menu__btn">
+            <span><i class="ri-menu-line"></i></span>
+          </div>
+        </div>
+        <ul class="nav__links" id="nav__links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Special</a></li>
+            <li><a href="#">Chef</a></li>
+            <li><a href="#">Client</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <div class="nav__btn">
+            <button class="btn"><i class="ri-shopping-bag-fill"></i></button>
+        </div>
+    </nav>
+    <section class="section__container header__container" id="home">
+        <div class="header__img">
+            <img src="iii.png" alt="header image">
+        </div>
+        <div class="header__content">
+            <h1>Meet, Eat, Enjoy The <span>True Taste</span></h1>
+            <p class="section__description">
+                Discover a world of flavors with FoodMan. Savor delicious meals crafted by top chefs, delivered right to your doorstep. Experience the joy of eating with us!
+            </p>
+            <div class="header__btn">
+                <button class="btn">Get Started</button>
+            </div>
+        </div>
+    </section>
+    <section class="section__container special__container" id="special">
+        <h2 class="section__header">Our Special Dish</h2>
+        <p class="section__description">Experience our signature dish, a culinary masterpiece that combines the finest ingredients and innovative techniques to deliver an unforgettable dining experience.</p>
+        <div class="special__grid">
+            <div class="special__card">
+                <img src="wewe.png" alt="special">
+                <h4>Chicken veg curry</h4>
+                <p>Delicious chicken curry with vegetables, cooked to perfection with a blend of aromatic spices.</p>
+            <div class="special__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+            </div>
+            <div class="special__footer">
+
+                <p class="price">$12.50</p>
+                <button class="btn">Add to Cart</button>
+            </div>
+            </div>
+            <div class="special__card">
+                <img src="qw.png" alt="special">
+                <h4>Italian pasta</h4>
+                <p>Delicious Italian pasta with a rich tomato sauce and fresh herbs.</p>
+            <div class="special__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+            </div>
+            <div class="special__footer">
+
+                <p class="price">$15.50</p>
+                <button class="btn">Add to Cart</button>
+            </div>
+            </div>
+             <div class="special__card">
+                <img src="erer.png" alt="special">
+                <h4>soup</h4>
+                <p>delicious soup with a rich flavor and fresh ingredients.</p>
+            <div class="special__ratings">
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+                <span><i class="ri-star-fill"></i></span>
+            </div>
+            <div class="special__footer">
+
+                <p class="price">$8.50</p>
+                <button class="btn">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+<section class="section__container explore__container">
+    <div class="explore__img">
+        <img src="vv.png" alt="explore">
+    </div>
+    <div class="explore__content">
+        <h1 class="section__header">
+            We Serve Healthy & Fresh Foods
+        </h1>
+        <p class="section__description">We are committed to providing you with the highest quality, nutritious meals made from fresh, locally sourced ingredients.</p>
+        <div class="explore__btn">
+            <button class="btn">
+                Explore More
+                <span><i class="ri-arrow-right-line"></i></span>
+            </button>
+    </div>
+</section>
+
+
+
+
+    
+    <script>
+        const menuBtn = document.getElementById('menu__btn');
+        const navLinks = document.getElementById('nav__links');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+
+    </script>
+</body>
+</html>
